@@ -4,6 +4,8 @@
 
 **페이지 열기**: https://id4erich.github.io/backpack-scooter-3d/ · 카드형: https://id4erich.github.io/backpack-scooter-3d/?layout=figure
 
+**시연 영상**: https://id4erich.github.io/backpack-scooter-3d/demo.html (52초, 1920×1080 60fps, 소리 없음. 파일은 `media/backpack-scooter-demo.mp4`)
+
 - 1:1 기어 한 쌍이 발판과 바퀴를 반대 방향으로 함께 접고 폅니다.
 - 클러치로 기어를 떼어 내면 바퀴는 선 채로 발판만 접을 수 있습니다 (캐리어 모드).
 - 바퀴는 잠금핀으로 고정되는 회전 마운트에서 90° 돌아갑니다.
